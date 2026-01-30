@@ -1,0 +1,5 @@
+{
+  "name": "Jump-Zone Trainer",
+  "description": "A high-precision timing trainer where you aim to hold the 'W' key for exactly 250 milliseconds with minimal gaps between presses.",
+  "requestFramePermissions": []
+}
